@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Careers | Jeppesen ForeFlight</title>
+<meta name="description" content="Build the software pilots and airlines rely on. Explore software engineering careers at Jeppesen ForeFlight.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#111a2e; --card:#16213a; --line:#24324f;
+    --text:#e8eefc; --muted:#9fb0d0; --accent:#4cc3ff; --accent2:#7cf2c4;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  code,.mono{font-family:"JetBrains Mono",monospace}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:700;letter-spacing:.2px;color:var(--text)}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:22px;font-size:.92rem}
+  .links a{color:var(--muted)}
+  .links a:hover{color:var(--text);text-decoration:none}
+  .btn{display:inline-block;background:var(--accent);color:#04121f;font-weight:600;padding:11px 20px;border-radius:999px}
+  .btn:hover{text-decoration:none;filter:brightness(1.08)}
+  .btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+  @media (max-width:820px){.links{display:none}}
+
+  /* hero */
+  .hero{padding:96px 0 80px;background:
+     radial-gradient(800px 400px at 85% -10%, rgba(76,195,255,.18), transparent 60%),
+     radial-gradient(600px 300px at 0% 110%, rgba(124,242,196,.10), transparent 60%)}
+  .eyebrow{font-family:"JetBrains Mono",monospace;color:var(--accent2);font-size:.85rem;margin-bottom:14px}
+  h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;max-width:820px}
+  .hero p{color:var(--muted);font-size:1.15rem;max-width:640px;margin:20px 0 32px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+
+  section{padding:76px 0;border-top:1px solid var(--line)}
+  section:nth-of-type(even){background:var(--bg2)}
+  h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:10px}
+  .lead{color:var(--muted);max-width:680px;margin-bottom:36px}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .tag{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--accent2);margin-bottom:10px}
+
+  .stack{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{font-family:"JetBrains Mono",monospace;font-size:.85rem;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+
+  .steps{counter-reset:s;display:grid;gap:14px}
+  .step{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(76,195,255,.15);color:var(--accent);font-weight:700}
+  .step h3{font-size:1rem}
+  .step p{color:var(--muted);font-size:.94rem}
+
+  .roles{display:grid;gap:12px}
+  .role{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px}
+  .role h3{font-size:1.02rem}
+  .meta{color:var(--muted);font-size:.88rem}
+
+  details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--muted);margin-top:10px}
+
+  .note{font-size:.8rem;color:#f5c26b;font-family:"JetBrains Mono",monospace}
+  footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#">Jeppesen ForeFlight <span>/ engineering</span></a>
+      <div class="links">
+        <a href="#why">Why us</a>
+        <a href="#teams">Teams</a>
+        <a href="#how">How we engineer</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#process">Interviewing</a>
+        <a href="#roles">Open roles</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="btn" href="#roles">See open roles</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">&gt; careers.software_engineering</div>
+      <h1>Build the software pilots trust at 35,000 feet.</h1>
+      <p>Our engineers write the apps, data pipelines, and services that help pilots, airlines, and flight departments plan, navigate, and fly safely around the world.</p>
+      <div class="cta">
+        <a class="btn" href="#roles">Explore engineering roles</a>
+        <a class="btn ghost" href="#process">How we interview</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="why">
+    <div class="wrap">
+      <h2>Why engineer here</h2>
+      <p class="lead">Your code ships to cockpits, flight decks, and operations centers. That means real users, real stakes, and work you can point to.</p>
+      <div class="grid">
+        <div class="card"><div class="tag">// impact</div><h3>Software that matters</h3><p>The products you build are used for flight planning, navigation, and operations by pilots and aviation organizations every day.</p></div>
+        <div class="card"><div class="tag">// craft</div><h3>Quality is the job</h3><p>Code review, automated testing, and thoughtful release practices are part of how we work, not an afterthought.</p></div>
+        <div class="card"><div class="tag">// growth</div><h3>Room to grow</h3><p>Clear engineering levels, mentorship, and paths into both technical leadership and people management.</p></div>
+        <div class="card"><div class="tag">// people</div><h3>Pilots on the team</h3><p>Many colleagues fly, so product decisions are grounded in how aviation actually works.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams">
+    <div class="wrap">
+      <h2>Engineering teams</h2>
+      <p class="lead">Find where your skills fit. Each team owns its services end to end.</p>
+      <div class="grid">
+        <div class="card"><div class="tag">mobile</div><h3>Mobile Apps</h3><p>Native apps for iPad, iPhone, and other devices, built for reliability in the air and offline.</p></div>
+        <div class="card"><div class="tag">web &amp; cloud</div><h3>Web &amp; Platform</h3><p>Web applications, APIs, and cloud services that power planning, sync, and account features.</p></div>
+        <div class="card"><div class="tag">data</div><h3>Aeronautical Data</h3><p>Pipelines that process charts, navigation databases, and weather so pilots get accurate, current data.</p></div>
+        <div class="card"><div class="tag">enterprise</div><h3>Airline &amp; Ops Solutions</h3><p>Software for airlines and flight departments: operations, crew tools, and integrations.</p></div>
+        <div class="card"><div class="tag">infra</div><h3>DevOps &amp; SRE</h3><p>CI/CD, observability, and infrastructure that keep services fast, secure, and available.</p></div>
+        <div class="card"><div class="tag">quality</div><h3>Test &amp; Quality Engineering</h3><p>Automation frameworks and test strategy for software where accuracy is non-negotiable.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <h2>What we build with</h2>
+      <p class="lead">A representative look at our tools. Exact stacks vary by team. <span class="note">[EDIT: confirm with engineering leads]</span></p>
+      <div class="stack">
+        <span class="chip">Swift</span><span class="chip">Kotlin</span><span class="chip">TypeScript</span><span class="chip">React</span>
+        <span class="chip">Java</span><span class="chip">C# / .NET</span><span class="chip">Python</span><span class="chip">Go</span>
+        <span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">PostgreSQL</span>
+        <span class="chip">GitHub Actions</span><span class="chip">Terraform</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How we engineer at Jeppesen ForeFlight</h2>
+      <p class="lead">The principles and practices behind our software. <span class="note">[EDIT: final language from the CTO]</span></p>
+      <div class="grid">
+        <div class="card"><div class="tag">01</div><h3>Principle one</h3><p>Placeholder for a core engineering value, such as how safety and accuracy shape design decisions.</p></div>
+        <div class="card"><div class="tag">02</div><h3>Principle two</h3><p>Placeholder for how teams own, ship, and support their work.</p></div>
+        <div class="card"><div class="tag">03</div><h3>Principle three</h3><p>Placeholder for how we review code, test, and release.</p></div>
+        <div class="card"><div class="tag">04</div><h3>Principle four</h3><p>Placeholder for how engineers learn, share knowledge, and grow.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <h2>Meet our engineers</h2>
+      <p class="lead">From interns to staff engineers, hear what the work is really like. <span class="note">[EDIT: collect quotes with each engineer's approval]</span></p>
+      <div class="grid">
+        <div class="card"><div class="tag">// mobile</div><p>"Quote from an engineer about what they build and why it matters to them."</p><h3 style="margin-top:14px">Name</h3><div class="meta">Role, Team · years at company</div></div>
+        <div class="card"><div class="tag">// data</div><p>"Quote about solving a hard technical problem with real aviation impact."</p><h3 style="margin-top:14px">Name</h3><div class="meta">Role, Team · years at company</div></div>
+        <div class="card"><div class="tag">// early career</div><p>"Quote from a recent grad or former intern about learning and mentorship."</p><h3 style="margin-top:14px">Name</h3><div class="meta">Role, Team · years at company</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="benefits">
+    <div class="wrap">
+      <h2>Benefits &amp; perks</h2>
+      <p class="lead">Support for your work, your health, and your life outside it. <span class="note">[EDIT: confirm every item with Total Rewards]</span></p>
+      <div class="grid">
+        <div class="card"><div class="tag">// pay</div><h3>Compensation</h3><p>Competitive salary, with pay ranges listed on job postings where required.</p></div>
+        <div class="card"><div class="tag">// health</div><h3>Health &amp; wellbeing</h3><p>Medical, dental, and vision coverage, plus wellbeing resources.</p></div>
+        <div class="card"><div class="tag">// time</div><h3>Time off</h3><p>Paid time off, holidays, and parental leave.</p></div>
+        <div class="card"><div class="tag">// future</div><h3>Retirement</h3><p>Retirement savings plan with company contribution.</p></div>
+        <div class="card"><div class="tag">// learning</div><h3>Learning &amp; growth</h3><p>Conferences, courses, and certifications to keep your skills sharp.</p></div>
+        <div class="card"><div class="tag">// aviation</div><h3>Aviation perks</h3><p>Placeholder for any flight-related benefits or programs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="locations">
+    <div class="wrap">
+      <h2>Locations &amp; work style</h2>
+      <p class="lead">Where our engineering teams work, and how. <span class="note">[EDIT: confirm offices and policy by team]</span></p>
+      <div class="grid">
+        <div class="card"><div class="tag">// office</div><h3>Office location</h3><p>City, State · Teams based here · Hybrid or onsite</p></div>
+        <div class="card"><div class="tag">// office</div><h3>Office location</h3><p>City, State · Teams based here · Hybrid or onsite</p></div>
+        <div class="card"><div class="tag">// remote</div><h3>Remote</h3><p>Which roles or teams can be remote, and any location requirements.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>How we interview engineers</h2>
+      <p class="lead">A consistent, transparent process so every candidate for the same role is evaluated the same way.</p>
+      <div class="steps">
+        <div class="step"><div><h3>Apply</h3><p>Submit your application. A recruiter reviews it and reaches out if there is a fit.</p></div></div>
+        <div class="step"><div><h3>Recruiter conversation</h3><p>About 30 minutes on your background, what you are looking for, and the role.</p></div></div>
+        <div class="step"><div><h3>Hiring manager chat</h3><p>A conversation about the team, the work, and your past projects.</p></div></div>
+        <div class="step"><div><h3>Technical interview</h3><p>A practical exercise related to the role's day-to-day work, followed by discussion. No trick questions.</p></div></div>
+        <div class="step"><div><h3>Team interviews &amp; offer</h3><p>Meet future teammates, ask your own questions, then hear back from us with a decision.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles">
+    <div class="wrap">
+      <h2>Open engineering roles</h2>
+      <p class="lead">Whether you're an experienced engineer or just starting out, browse every current software engineering opening in one place.</p>
+      <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+        <div><h3>All software engineering jobs</h3><div class="meta">Mobile · Web &amp; Platform · Data · Enterprise · DevOps &amp; SRE · Quality · Internships &amp; new grad</div></div>
+        <a class="btn" href="#UKG-ENGINEERING-SEARCH-URL">Search engineering jobs</a>
+      </div>
+      <p class="note" style="margin-top:12px">[EDIT: replace link with the filtered UKG Recruiting search URL for engineering]</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <p class="lead">Common questions from engineering candidates.</p>
+      <details><summary>Do I need to be a pilot or know aviation?</summary><p>No. Curiosity helps, and you'll learn the domain on the job from teammates who fly.</p></details>
+      <details><summary>Do you offer remote or hybrid work?</summary><p>It depends on the role and team. Each posting lists its work arrangement. <span class="note">[EDIT]</span></p></details>
+      <details><summary>Do you hire new grads and interns?</summary><p>Yes, through our campus recruiting program. <span class="note">[EDIT: add timing and link]</span></p></details>
+      <details><summary>How long does the interview process take?</summary><p>Typically a few weeks from first conversation to decision. <span class="note">[EDIT]</span></p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jeppesen ForeFlight. Equal opportunity employer.</span>
+    <span><a href="#">Company careers site</a> · <a href="#">Privacy</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
